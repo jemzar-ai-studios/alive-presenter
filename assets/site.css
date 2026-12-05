@@ -156,8 +156,8 @@ figcaption { color: var(--silver); font-size: .9rem; margin-top: .75rem; }
 .guide-flow > section + section { margin-top: 2.6rem; padding-top: 1.8rem; border-top: 1px solid var(--line); }
 kbd { font: .92em/1.15 var(--sans); display: inline-block; padding: .13em .36em; background: var(--charcoal); border: 1px solid #585b65; border-bottom-width: 2px; border-radius: .26em; }
 .paper-check { list-style: none; padding: 0; }
-.paper-check li { display: flex; gap: .65rem; align-items: baseline; padding: .38rem 0; }
-.paper-check li::before { content: ''; border: 1px solid currentColor; width: .83em; height: .83em; flex: 0 0 .83em; }
+.paper-check li { position: relative; padding: .38rem 0 .38rem 1.5rem; }
+.paper-check li::before { content: ''; position: absolute; inset: .78em auto auto 0; border: 1px solid currentColor; width: .83em; height: .83em; }
 .controls-list dt { font-weight: 700; }
 .controls-list dd { margin: .15rem 0 .75rem; color: var(--silver); }
 .print-actions { margin: 0 auto 3.1rem; }
@@ -184,4 +184,17 @@ kbd { font: .92em/1.15 var(--sans); display: inline-block; padding: .13em .36em;
   .print-sheet h2 { font-size: 16pt; }
   .print-sheet li, .print-sheet dd { break-inside: avoid; }
   .print-sheet kbd { background: white; border-color: #888; }
+}
+
+.workshop-list { margin: 0; border-top: 1px solid var(--line); }
+.workshop-list > div { display: grid; grid-template-columns: minmax(13rem,1fr) minmax(0,1.5fr); gap: .8rem 1.6rem; align-items: center; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.workshop-list dt { display: flex; align-items: center; gap: .8rem; }
+.workshop-list small { display: block; color: var(--silver); }
+.workshop-list dd { margin: 0; color: var(--silver); }
+.monogram { display: grid; place-items: center; width: 3.15rem; height: 3.15rem; flex: 0 0 3.15rem; border: 1px solid #74634b; border-radius: 50%; background: var(--charcoal); color: var(--gold); font: 1.05rem var(--serif); }
+@media (max-width: 650px) {
+  .workshop-list > div { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .primary { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0,1fr)); }
 }
