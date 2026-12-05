@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · ALIVE Presenter</title>
+  <meta name="robots" content="noindex">
+  <script>
+    // Project Pages use the first URL segment as the repository path, even for nested missing URLs.
+    if (location.hostname.endsWith(".github.io") || (location.hostname === "127.0.0.1" && location.pathname.startsWith("/alive-presenter-site/"))) {
+      const project = location.pathname.split("/")[1];
+      if (/^[a-zA-Z0-9_.-]+$/.test(project)) {
+        const base = document.createElement("base");
+        base.href = new URL(project + "/", location.origin + "/").href;
+        document.head.append(base);
+      }
+    }
+  </script>
+  <link rel="icon" href="assets/alive-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body><main class="section wrap">
+  <a class="wordmark" href="index.html"><img src="assets/alive-mark.svg" alt="" width="28" height="28"> ALIVE Presenter</a>
+  <section class="page-intro"><p class="eyebrow">404 · Page not found</p><h1>Nothing on this slide.</h1><p class="lead">The address you opened doesn’t point to a page on this site.</p><div class="actions"><a class="btn" href="index.html">Back to Home</a><a class="btn btn-alt" href="download.html">Download</a></div></section>
+</main></body></html>

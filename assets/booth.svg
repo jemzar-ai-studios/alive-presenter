@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="A volunteer works at the media booth during a service">
+<defs><radialGradient id="front" cx=".52" cy=".31" r=".66"><stop stop-color="#9d7145"/><stop offset=".51" stop-color="#45382c"/><stop offset="1" stop-color="#1a1b22"/></radialGradient></defs>
+<path fill="url(#front)" d="M0 0h900v480H0z"/>
+<path fill="#191a1f" d="M0 0h900v32L707 51H194L0 93zM0 0h101l26 480H0zM836 0h64v480h-71z" opacity=".66"/>
+<path fill="#282428" d="M229 277V126Q229 47 452 25q223 22 223 101v151z"/>
+<path fill="#68513b" fill-opacity=".75" stroke="#836d53" stroke-width="2" d="M249 269V133q0-67 203-91 203 24 203 91v136z"/>
+<path fill="#dbc193" d="M341 125h224v105H341z" opacity=".72"/>
+<path fill="#382e2b" d="M361 140h184v75H361z" opacity=".8"/>
+<path stroke="#e5d6b0" stroke-width="2.5" opacity=".78" d="M406 171h95m-84 11h73m-74 11h75"/>
+<path fill="#342726" d="M225 268h456l23 21H200z"/>
+<path fill="#ac855c" opacity=".31" d="m376 233-111 183h380L528 233z"/>
+<g fill="#2c272b"><path d="M147 369q7-27 23-26 15 1 22 25l-13 21h-29zm75-31q5-24 19-24 14 0 19 24l-7 19h-29zm414 16q7-26 22-26 15 1 24 25l-8 19h-34zm75 16q7-26 22-26 16 1 24 26l-8 19h-34z"/><path d="M95 408q14-47 72-48 59 0 82 55zm94-27q4-37 54-47 47 2 58 40zm402 16q14-43 68-45 48 1 65 44zm70 25q13-40 72-51 60 5 82 47z"/></g>
+<path fill="#181a20" d="M0 417h900v63H0zM468 480q-8-86 52-116 60-17 111 27l42 89z"/>
+<path fill="#23252c" d="M514 341q0-58 44-58 39 0 43 56l-7 32-48 6-29-19z"/>
+<path fill="none" stroke="#b18765" stroke-width="2" opacity=".6" d="M516 329q2-44 42-46 29 1 37 29m-78 63q-31 18-42 44"/>
+<path fill="#15181e" stroke="#6c5a49" stroke-width="2" d="M260 343h184v101H260z"/><path fill="#4e3e37" d="M271 353h162v72H271z"/><path fill="#967e64" d="M282 367h60v26h-60zm71 0h69v26h-69z" opacity=".7"/><path fill="#c4a36c" d="M282 405h140v2H282z" opacity=".65"/>
+</svg>
