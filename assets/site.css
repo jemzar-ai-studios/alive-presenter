@@ -193,6 +193,7 @@ figcaption { color: var(--silver); font-size: .9rem; margin-top: .75rem; }
 .guide-index a { display: inline-flex; align-items: center; min-height: 2.6rem; }
 .guide-next { display: grid; margin-top: 1rem; border-top: 1px solid var(--line); }
 .guide-flow > section + section { margin-top: 2.6rem; padding-top: 1.8rem; border-top: 1px solid var(--line); }
+.guide-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: .28rem; background: var(--ink); }
 kbd { font: .92em/1.15 var(--sans); display: inline-block; padding: .13em .36em; background: var(--charcoal); border: 1px solid #585b65; border-bottom-width: 2px; border-radius: .26em; }
 .paper-check { list-style: none; padding: 0; }
 .paper-check li { position: relative; padding: .38rem 0 .38rem 1.5rem; }
