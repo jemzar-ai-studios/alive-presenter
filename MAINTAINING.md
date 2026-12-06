@@ -19,16 +19,7 @@ In `download.html`, update the version in the release heading and Honest Board a
 
 Keep the official mark at `assets/alive-mark.svg`. When replacing `operator.png` or `projection.png`, use a genuine screenshot from the released application and update the relevant alt text, captions, width, and height in `index.html` or `features.html`. Replace `assets/social.png` at 1200 × 630 if the branding changes. Once the Pages URL is confirmed, set each page’s `og:image` to the final public URL for that artwork so social crawlers can resolve it.
 
-The homepage keeps the original artwork until the approved photographs arrive. Place the WebP files below in `assets/` and update the matching `img` in `index.html`. Use the filename as a relative path, set the width and height attributes to the photo dimensions, and update story alt text to describe the delivered photo. Keep the hero alt text empty, its high fetch priority, and the story images lazy-loaded. The story frames maintain their 15:8 crop while loading.
-
-| Slot | File | Export | Composition |
-| --- | --- | --- | --- |
-| Hero, quiet sanctuary | `assets/hero-quiet-sanctuary.webp` | 1920 × 1080, 16:9 | Dark foreground and quiet left side for text. Keep the warm focal point near center-right so it survives the mobile crop. |
-| Some arrive early | `assets/story-arrive-early.webp` | 1500 × 800, 15:8 | Close-up of natural hands and realistic media equipment in soft morning light. |
-| Some serve unseen | `assets/story-serve-unseen.webp` | 1500 × 800, 15:8 | Volunteer seen from behind at the console, with worship and warm stage light beyond. |
-| Their service matters | `assets/story-service-matters.webp` | 1500 × 800, 15:8 | Empty sanctuary after the service, with warm residual light. |
-
-Aim for a WebP budget of about 250 KB for the hero and 150 KB per scene. Check both desktop and mobile framing after swapping the files.
+The four approved WebP images in `assets/` retain the source artwork’s proportions. The hero uses `hero-sanctuary.webp` (1672 × 941). The story uses `unseen-early.webp` and `unseen-serving.webp` (both 1536 × 1024), followed by `unseen-after.webp` (1672 × 941). The story frames display a responsive 15:8 crop. Keep the hero eager, the story images lazy-loaded, and the disclosure beneath the sequence. Check the cross and headline together at narrow widths.
 
 ## Preview locally
 
