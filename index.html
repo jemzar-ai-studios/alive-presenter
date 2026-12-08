@@ -9,11 +9,12 @@
   <meta property="og:title" content="ALIVE Presenter · For every church">
   <meta property="og:description" content="Free and open-source church presentation software designed to serve those who serve.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/social.png">
+  <meta property="og:image" content="https://jemzar-ai-studios.github.io/alive-presenter/assets/social.png">
   <meta property="og:image:alt" content="ALIVE Presenter. Freely given. Faithfully crafted. For every church.">
   <link rel="icon" href="assets/alive-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/reveals.js" defer></script>
+  <link rel="stylesheet" href="assets/launch.css">
+  <script src="assets/launch.js" defer></script>
 
 </head>
 <body>
@@ -30,48 +31,120 @@
     </nav>
   </div></header>
   <main id="main" tabindex="-1">
+<section class="launch-hero" aria-labelledby="hero-title">
+  <div class="wrap launch-grid">
+    <div class="launch-copy">
+      <p class="eyebrow">An open-source ministry project</p>
+      <h1 id="hero-title"><span>Freely given.</span> <span>Faithfully crafted.</span> <em>For every church.</em></h1>
+      <p class="launch-summary">Church presentation software designed to serve those who serve.</p>
+      <div class="launch-actions">
+        <a class="launch-button" href="download.html"><span class="download-glyph" aria-hidden="true">↓</span> Download for Windows</a>
+        <a class="launch-secondary" href="features.html">Explore ALIVE Presenter <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="launch-sanctuary">
+      <img src="assets/hero-sanctuary.webp" width="1672" height="941" fetchpriority="high" alt="">
+    </div>
+  </div>
+  <div class="wrap launch-foot">
+    <p>Free · Open-source · No subscriptions</p>
+    <p>Windows 10 or 11, 64-bit</p>
+  </div>
+</section>
 
-<section class="hero" aria-labelledby="hero-title">
-  <img class="hero-art" src="assets/hero-sanctuary.webp" alt="" width="1672" height="941" fetchpriority="high">
-  <div class="wrap hero-inner">
-  <p class="eyebrow">An open-source ministry project</p>
-  <h1 id="hero-title">Freely given.<br>Faithfully crafted.<span><em>For every church.</em></span></h1>
-  <p class="lead">Church presentation software designed to serve those who serve.</p>
-  <div class="actions"><a class="btn" href="download.html">Download for Windows</a><a class="btn btn-alt" href="features.html">Explore ALIVE Presenter</a></div>
-  <p class="hero-meta"><span>Free · Open-source · No subscriptions</span><span>Windows 10 or 11, 64-bit</span></p>
-</div></section>
-<section class="section wrap conviction" aria-labelledby="conviction" data-reveal="quiet">
-  <h2 id="conviction">Ministry doesn't have to be expensive.<br>Excellence shouldn't be a luxury.</h2>
-  <a class="text-link" href="vision.html">Read our ministry vision <span aria-hidden="true">&nbsp;→</span></a>
+<section class="launch-conviction" aria-labelledby="conviction">
+  <div class="wrap">
+    <h2 id="conviction">Ministry doesn't have to be expensive.<br>Excellence shouldn't be a luxury.</h2>
+    <a class="launch-secondary" href="vision.html">Read our ministry vision <span aria-hidden="true">↗</span></a>
+  </div>
 </section>
-<section class="section wrap rule" aria-labelledby="unseen">
-  <header class="story-head"><h2 id="unseen">The Unseen Hands</h2></header>
-  <div class="story-list">
-  <article class="story" data-reveal="story">
-    <figure><img src="assets/unseen-early.webp" alt="A desk lamp lights a laptop, compact audio mixer and coffee mug beside the sanctuary windows." width="1536" height="1024" loading="lazy" decoding="async"></figure>
-    <div><p class="eyebrow">Before anyone arrives</p><h3>Some arrive early.</h3><p>Preparing every detail before the first person walks through the door.</p></div>
-  </article>
-  <article class="story" data-reveal="story">
-    <figure><img src="assets/unseen-serving.webp" alt="A media volunteer sits at the console, looking past the laptop toward the congregation and lit stage." width="1536" height="1024" loading="lazy" decoding="async"></figure>
-    <div><p class="eyebrow">While everyone worships</p><h3>Some serve unseen.</h3><p>Faithfully supporting worship, often without recognition.</p></div>
-  </article>
-  <article class="story" data-reveal="story">
-    <figure><img src="assets/unseen-after.webp" alt="Sunlight falls across rows of empty plastic chairs, with drums and a keyboard beside the sanctuary platform." width="1672" height="941" loading="lazy" decoding="async"></figure>
-    <div><p class="eyebrow">When everyone leaves</p><h3>Their service matters.</h3><p>And the tools they use should make that service a little lighter.</p></div>
-  </article></div>
-  <div class="statement" data-reveal="quiet"><h2>We serve those who serve.</h2><p>Free is the price. Excellence is the standard.</p></div>
-  <p class="imagery-note">AI-generated illustrative imagery inspired by a Sunday in a small church.</p>
+
+<section class="launch-story" id="unseen" aria-labelledby="unseen-title">
+  <header class="wrap story-opening">
+    <h2 id="unseen-title">The Unseen Hands</h2>
+  </header>
+  <div class="wrap story-scroll" data-story-scroll>
+    <aside class="story-aside">
+      <nav aria-label="The Unseen Hands chapters" class="story-nav">
+        <a href="#before-service">Before anyone arrives</a>
+        <a href="#during-service">While everyone worships</a>
+        <a href="#after-service">When everyone leaves</a>
+      </nav>
+    </aside>
+    <div class="story-films">
+      <article class="story-chapter" id="before-service" data-chapter>
+        <img src="assets/unseen-early.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A desk lamp lights a laptop, compact audio mixer and coffee mug beside the sanctuary windows.">
+        <div class="chapter-text"><p class="eyebrow chapter-time">Before anyone arrives</p><h3>Some arrive early.</h3><p>Preparing every detail before the first person walks through the door.</p></div>
+      </article>
+      <article class="story-chapter" id="during-service" data-chapter>
+        <img src="assets/unseen-serving.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A media volunteer sits at the console, looking past the laptop toward the congregation and lit stage.">
+        <div class="chapter-text"><p class="eyebrow chapter-time">While everyone worships</p><h3>Some serve unseen.</h3><p>Faithfully supporting worship, often without recognition.</p></div>
+      </article>
+      <article class="story-chapter" id="after-service" data-chapter>
+        <img src="assets/unseen-after.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Sunlight falls across rows of empty plastic chairs, with drums and a keyboard beside the sanctuary platform.">
+        <div class="chapter-text"><p class="eyebrow chapter-time">When everyone leaves</p><h3>Their service matters.</h3><p>And the tools they use should make that service a little lighter.</p></div>
+      </article>
+      <p class="launch-art-note">AI-generated illustrative imagery inspired by a Sunday in a small church.</p>
+    </div>
+  </div>
 </section>
-<section class="section wrap rule showcase" aria-labelledby="real-app">
-  <div><h2 id="real-app">A quiet workspace for live worship.</h2><p class="lead">Build your schedule, prepare the next item in Preview, and send it Live when it’s ready.</p><a class="text-link" href="features.html">See how it works <span aria-hidden="true">&nbsp;→</span></a></div>
-  <figure data-reveal="screen"><img class="app-shot" src="assets/operator.png" width="1384" height="861" alt="ALIVE Presenter operator workspace. The chorus is ready in Preview while the first verse is Live." loading="lazy" decoding="async"><figcaption>ALIVE Presenter with a sample song in Preview and Live. <a href="assets/operator.png">View the full-size operator screenshot</a>.</figcaption></figure>
+
+<section class="launch-pledge" aria-labelledby="serve-title">
+  <div class="wrap">
+    <h2 id="serve-title">We serve those who serve.</h2>
+    <p>Free is the price. Excellence is the standard.</p>
+  </div>
 </section>
-<section class="section wrap rule" aria-labelledby="thanks-home"><div class="copy" data-reveal="quiet">
-  <h2 id="thanks-home">Shoulders We Stand On</h2>
-  <p class="lead">ALIVE Presenter builds on Himnova Live by Nicolas Amorosi and the generosity of open-source contributors.</p>
-  <a class="text-link" href="shoulders.html">Read our acknowledgments <span aria-hidden="true">&nbsp;→</span></a>
-</div></section>
+
+<section class="workspace-section" id="workspace" aria-labelledby="real-app">
+  <div class="wrap workspace-grid">
+    <div class="workspace-copy">
+      <h2 id="real-app">A quiet workspace for live worship.</h2>
+      <p>Build your schedule, prepare the next item in Preview, and send it Live when it’s ready.</p>
+      <a class="launch-secondary" href="features.html">See how it works <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="product-workbench" data-workbench>
+      <div class="workbench-tabs" data-view-tabs aria-label="Workspace views" hidden>
+        <button type="button" data-view="workspace-preview">Preview</button>
+        <button type="button" data-view="workspace-live">Live Output</button>
+      </div>
+      <figure class="workbench-panel" id="workspace-preview" data-view-panel>
+        <div class="workbench-layer">
+          <img src="assets/operator-screen.webp" width="1384" height="861" loading="lazy" decoding="async" alt="ALIVE Presenter operator workspace. The chorus is ready in Preview while the first verse is Live.">
+          <div class="workbench-live-inset" aria-hidden="true">
+            <span>Live Output</span>
+            <img src="assets/projection-screen.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
+          </div>
+        </div>
+        <figcaption>
+          <div><strong>Preview</strong><p>The chorus is selected in Preview. The verse is still on the Live monitor.</p></div>
+          <a href="assets/operator.png" data-screen-file>View full-size operator screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="workbench-panel" id="workspace-live" data-view-panel>
+        <img src="assets/projection-screen.webp" width="800" height="450" loading="lazy" decoding="async" alt="The sample song’s first verse on the projector output.">
+        <figcaption>
+          <div><strong>Live Output</strong><p>The projector shows the verse currently Live.</p></div>
+          <a href="assets/projection.png" data-screen-file>View full-size projector screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="launch-credits wrap" aria-labelledby="thanks-home">
+  <div><h2 id="thanks-home">Shoulders We Stand On</h2><p>ALIVE Presenter builds on Himnova Live by Nicolas Amorosi and the generosity of open-source contributors.</p></div>
+  <a class="launch-secondary" href="shoulders.html">Read our acknowledgments <span aria-hidden="true">↗</span></a>
+</section>
   </main>
+<dialog class="launch-dialog" aria-labelledby="screen-dialog-title">
+  <header class="dialog-tools">
+    <h2 id="screen-dialog-title">ALIVE Presenter screenshot</h2>
+    <form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
+  </header>
+  <div data-dialog-image></div>
+  <a data-dialog-file target="_blank" rel="noopener">Open image file <span aria-hidden="true">↗</span></a>
+</dialog>
   <footer class="site-footer"><div class="wrap">
     <div class="footer-main">
       <div><a class="wordmark" href="index.html"><img src="assets/alive-mark.svg" alt="" width="26" height="26"> ALIVE Presenter</a><p>Crafted in the Philippines by Jemzar AI Studios.</p></div>

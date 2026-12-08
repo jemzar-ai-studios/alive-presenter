@@ -9,7 +9,7 @@ The website uses static HTML, CSS, and a small amount of JavaScript. It has no b
 - `guides.html`, `booth-card.html`, `tuesday-trial.html`, `letter.html`, and `community.html` contain the volunteer and community material.
 - `shoulders.html` contains the upstream acknowledgments. `workshop.html` contains the creative credits and AI-assistance disclosure.
 - The navigation and footer are static HTML repeated across the main pages. Update each copy when changing a shared link. Keep page and asset links relative.
-- `assets/site.css` contains the palette, responsive layouts, reveal transitions, reduced-motion support, and Booth Card print styles. `assets/reveals.js` starts the one-time scroll reveals on the homepage and Features page. `assets/volunteers.js` manages the print button and browser-only rehearsal progress.
+- `assets/site.css` contains the shared palette, base layouts, and Booth Card print styles. `assets/launch.css` styles the homepage, story chapters, and screenshot viewer. `assets/launch.js` handles chapter navigation, workspace tabs, and the full-size screenshot dialog. `assets/volunteers.js` manages the print button and browser-only rehearsal progress.
 
 ## Update a release
 
@@ -17,9 +17,9 @@ In `download.html`, update the version in the release heading and Honest Board a
 
 ## Replace visuals
 
-Keep the official mark at `assets/alive-mark.svg`. When replacing `operator.png` or `projection.png`, use a genuine screenshot from the released application and update the relevant alt text, captions, width, and height in `index.html` or `features.html`. Replace `assets/social.png` at 1200 × 630 if the branding changes. Once the Pages URL is confirmed, set each page’s `og:image` to the final public URL for that artwork so social crawlers can resolve it.
+Keep the official mark at `assets/alive-mark.svg`. When replacing `operator.png` or `projection.png`, use a genuine screenshot from the released application, regenerate its corresponding `*-screen.webp` rendition, and update the relevant alt text, captions, width, and height in `index.html` and `features.html`. Replace `assets/social.png` at 1200 × 630 if the branding changes. Keep each page’s `og:image` set to its public URL so social crawlers can resolve it.
 
-The four approved WebP images in `assets/` retain the source artwork’s proportions. The hero uses `hero-sanctuary.webp` (1672 × 941). The story uses `unseen-early.webp` and `unseen-serving.webp` (both 1536 × 1024), followed by `unseen-after.webp` (1672 × 941). The story frames display a responsive 15:8 crop. Keep the hero eager, the story images lazy-loaded, and the disclosure beneath the sequence. Check the cross and headline together at narrow widths.
+The hero uses `hero-sanctuary.webp` (1672 × 941). The story uses `unseen-early.webp` and `unseen-serving.webp` (both 1536 × 1024), followed by `unseen-after.webp` (1672 × 941). The story frames use responsive crops. Keep the hero eager, the story images lazy-loaded, and the disclosure beneath the sequence. Check the cross and headline together at narrow widths.
 
 ## Preview locally
 
