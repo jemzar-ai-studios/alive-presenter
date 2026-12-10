@@ -45,7 +45,6 @@ for (const workbench of document.querySelectorAll("[data-workbench]")) {
         const panel = panels[index];
         if (panel) {
           panel.hidden = !active;
-          panel.toggleAttribute("data-current", active);
         }
       });
     }
@@ -65,7 +64,6 @@ if (story && "IntersectionObserver" in window) {
     const observer = new IntersectionObserver(entries => {
       for (const { isIntersecting, target } of entries) {
         if (!isIntersecting) continue;
-        target.setAttribute("data-entered", "");
         for (const link of links) {
           if (link.hash === "#" + target.id) link.setAttribute("aria-current", "location");
           else link.removeAttribute("aria-current");

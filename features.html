@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-    <title>Features · ALIVE Presenter</title>
+  <title>Features · ALIVE Presenter</title>
   <meta name="description" content="See ALIVE Presenter’s real operator workspace and projector output, and explore the tools for a service.">
   <meta name="theme-color" content="#17191E">
   <meta property="og:title" content="Features · ALIVE Presenter">
@@ -16,7 +16,6 @@
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/launch.css">
   <script src="assets/launch.js" defer></script>
-
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,44 +35,67 @@
   <div class="wrap feature-launch-grid">
     <div class="feature-launch-copy">
       <h1>In the booth</h1>
-      <p>A workspace for preparing, checking and presenting worship.</p>
-      <a class="launch-button" href="download.html"><span class="download-glyph" aria-hidden="true">↓</span> Download for Windows</a>
+      <p>Prepare the service, cue the next item, and see what’s on the projector while you work.</p>
+      <a class="launch-button" href="download.html">Download ALIVE Presenter</a>
     </div>
     <div class="product-workbench" data-workbench>
-  <div class="workbench-tabs" data-view-tabs aria-label="Workspace views" hidden>
-    <button type="button" data-view="workspace-preview">Preview</button>
-    <button type="button" data-view="workspace-live">Live Output</button>
-  </div>
-  <figure class="workbench-panel" id="workspace-preview" data-view-panel>
-    <img src="assets/operator-screen.webp" width="1384" height="861" loading="lazy" decoding="async" alt="ALIVE Presenter operator workspace. The chorus is ready in Preview while the first verse is Live.">
-    <figcaption>
-      <div><strong>Preview</strong><p>The chorus is selected in Preview. The verse is still on the Live monitor.</p></div>
-      <a href="assets/operator.png" data-screen-file>View full-size operator screenshot <span aria-hidden="true">↗</span></a>
-    </figcaption>
-  </figure>
-  <figure class="workbench-panel" id="workspace-live" data-view-panel>
-    <img src="assets/projection-screen.webp" width="800" height="450" loading="lazy" decoding="async" alt="The sample song’s first verse on the projector output.">
-    <figcaption>
-      <div><strong>Live Output</strong><p>The projector shows the verse currently Live.</p></div>
-      <a href="assets/projection.png" data-screen-file>View full-size projector screenshot <span aria-hidden="true">↗</span></a>
-    </figcaption>
-  </figure>
-</div>
+      <div class="workbench-tabs" data-view-tabs aria-label="Workspace views" hidden>
+        <button type="button" data-view="workspace-preview">Operator workspace</button>
+        <button type="button" data-view="workspace-live">Congregation view</button>
+      </div>
+      <figure class="workbench-panel" id="workspace-preview" data-view-panel>
+        <img src="assets/operator-screen.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A Sunday service schedule beside Preview and Live. The next pair of hymn lines is cued in Preview.">
+        <figcaption>
+          <div><strong>Operator workspace</strong><p>The first lines of Holy, Holy, Holy are Live. The next lines are ready in Preview.</p></div>
+          <a href="assets/operator.png" data-screen-file>View full-size operator screenshot</a>
+        </figcaption>
+      </figure>
+      <figure class="workbench-panel" id="workspace-live" data-view-panel>
+        <img src="assets/projection-screen.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="The first two lines of Holy, Holy, Holy appear in warm white on the graphite projector background.">
+        <figcaption>
+          <div><strong>Congregation view</strong><p>The projector shows the lines marked Live in the operator workspace.</p></div>
+          <a href="assets/projection.png" data-screen-file>View full-size projector screenshot</a>
+        </figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 <section class="section wrap rule">
-  <div class="section-heading"><h2>Prepare the whole service.</h2></div>
+  <div class="section-heading"><h2>When the service is Live</h2></div>
+  <dl class="rows">
+    <div><dt>Cover or recover the picture</dt><dd>Use BLACK or LOGO to cover the projector. In the Live header, Back to previous returns to the last item and its position.</dd></div>
+    <div><dt>Keep control of what goes Live</dt><dd>Preview clicks stay in Preview, and the item on the projector carries a LIVE label. A repeat GO LIVE press on the same item is ignored while a deck is still loading.</dd></div>
+    <div><dt>Protect the order of service</dt><dd>Clear asks for confirmation and names the schedule. If the schedule was saved, its copy is still in Saved schedules.</dd></div>
+    <div><dt>Work from the keyboard</dt><dd>Use Tab and the arrow keys to find the next item in the schedule, Bible, songs, and utilities. The monitor columns keep the essential shortcuts in view.</dd></div>
+    <div><dt>Set up the booth your way</dt><dd>Resize the columns and the app remembers them. Fold away the resource tabs during the service. Failed searches and saves explain the problem and give you a way to retry.</dd></div>
+  </dl>
+  <p><a class="launch-secondary" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/blob/main/docs/release-notes-v1.0.1-hardening.md">Read the full hardening notes</a></p>
+</section>
+<section class="section wrap rule sermon-section">
+  <div class="sermon-layout">
+    <div>
+      <h2>From Scripture to sermon</h2>
+      <p>In this Sunday service, Philippians 2:5 is still on the projector while the first sermon slide is ready in Preview.</p>
+    </div>
+    <figure class="workbench-panel">
+      <img src="assets/scripture-sermon-screen.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Mind of Christ sermon deck is in Preview while Philippians 2:5 remains Live.">
+      <figcaption><strong>Scripture and sermon slides</strong><a href="assets/scripture-sermon.png" data-screen-file>View full-size screenshot</a></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section wrap rule">
+  <div class="section-heading"><h2>Prepare the whole service</h2></div>
   <dl class="rows">
     <div><dt>Worship lyrics and schedules</dt><dd>Arrange the order of service. Navigate verses and choruses in Thumbnails or Simple Lyrics.</dd></div>
     <div><dt>Scripture presentation</dt><dd>Choose a bundled edition, find a passage and send a verse to the projector when it’s ready. <a href="download.html#bible-editions">See the included editions</a>.</dd></div>
     <div><dt>Motion backgrounds and media</dt><dd>Play images, videos and audio. Drag a video from Media onto a scheduled song to set a motion background for that item.</dd></div>
-    <div><dt>PowerPoint and PDF</dt><dd>Cue a slide or PDF page in Preview. See current PowerPoint testing status on <a href="download.html#honest-board">The Honest Board</a>.</dd></div>
+    <div><dt>PowerPoint and PDF</dt><dd>Cue a slide or PDF page in Preview. See current PowerPoint testing status on <a href="download.html#honest-board">release verification</a>.</dd></div>
     <div><dt>Countdown overlays</dt><dd>Run a standalone timer or place a transparent countdown over content already Live.</dd></div>
     <div><dt>Text visibility controls</dt><dd>Choose Original, Auto, or Invert independently in Preview and Live for text the app renders.</dd></div>
-    <div><dt>External display operation</dt><dd>Use an extended Windows display for projection. Assign a separate stage display if your setup calls for one.</dd></div>
+    <div><dt>External display operation</dt><dd>Use an extended display for projection. Assign a separate stage display if your setup calls for one.</dd></div>
     <div><dt>Offline operation</dt><dd>Use local songs, Bible editions, media and the operator guide without internet after setup.</dd></div>
   </dl>
-  <div class="actions"><a class="btn" href="download.html">Download for Windows</a></div>
+  <div class="actions"><a class="btn" href="download.html">Download ALIVE Presenter</a></div>
 </section>
   </main>
 <dialog class="launch-dialog" aria-labelledby="screen-dialog-title">

@@ -4,18 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-    <title>Download · ALIVE Presenter</title>
-  <meta name="description" content="Download ALIVE Presenter for Windows, verify checksums, and see the release testing status.">
+  <title>Download · ALIVE Presenter</title>
+  <meta name="description" content="Download ALIVE Presenter for Windows and Linux, verify checksums, and see the release testing status.">
   <meta name="theme-color" content="#17191E">
   <meta property="og:title" content="Download · ALIVE Presenter">
-  <meta property="og:description" content="Download ALIVE Presenter for Windows, verify checksums, and see the release testing status.">
+  <meta property="og:description" content="Download ALIVE Presenter for Windows and Linux, verify checksums, and see the release testing status.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://jemzar-ai-studios.github.io/alive-presenter/assets/social.png">
   <meta property="og:image:alt" content="ALIVE Presenter — church presentation software for lyrics, Scripture, slides and timers">
   <link rel="icon" href="assets/alive-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/launch.css">
-
 </head>
 <body class="launch-download">
   <a class="skip" href="#main">Skip to content</a>
@@ -31,38 +30,50 @@
     </nav>
   </div></header>
   <main id="main" tabindex="-1">
-<section class="page-intro wrap"><div class="measure"><p class="eyebrow">Release v1.0.1-hardening</p><h1>Download ALIVE Presenter</h1><p class="lead">For Windows 10 or 11 (64-bit) and Linux (64-bit). Free, open-source, no account, no subscription — and it works fully offline.</p></div></section>
-<section class="section wrap rule">
-  <div class="release-grid">
-    <div><h2>Downloads</h2><p class="muted">Windows installer, or a Linux build you can run without installing (AppImage) or install properly (.deb).</p>
-      <div class="actions"><a class="btn" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/ALIVE-Presenter-1.0.1-win-x64.exe">Windows x64 installer</a><a class="btn btn-alt" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/ALIVE-Presenter-1.0.1-linux-x86_64.AppImage">Linux AppImage</a><a class="btn btn-alt" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/ALIVE-Presenter-1.0.1-linux-amd64.deb">Linux .deb</a></div>
-      <div class="release-links"><a class="text-link" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/SHA256SUMS.txt">SHA-256 checksums</a><a class="text-link" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/tag/v1.0.1-hardening">Release notes</a></div>
-    </div>
-    <aside class="notice"><h3>Unsigned installer</h3><p>Windows SmartScreen may flag the installer because Windows cannot verify its publisher. Download from the official GitHub release and compare its SHA-256 checksum before opening it. On Linux the AppImage needs one step — make it executable — then it just runs. Follow your church’s security policy if Windows blocks the file.</p></aside>
+<section class="wrap download-intro" aria-labelledby="download-title">
+  <h1 id="download-title">Download ALIVE Presenter</h1>
+  <p class="download-release">Version <strong>v1.0.1-hardening</strong> · Free and open source</p>
+  <ul class="download-options">
+    <li>
+      <a class="launch-button" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/ALIVE-Presenter-1.0.1-win-x64.exe">Windows x64 installer</a>
+      <p>Windows 10 or 11 · 64-bit</p>
+    </li>
+    <li>
+      <a class="launch-button" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/ALIVE-Presenter-1.0.1-linux-x86_64.AppImage">Linux AppImage</a>
+      <p>Linux x86-64 · Runs without installing</p>
+    </li>
+    <li>
+      <a class="launch-button" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/ALIVE-Presenter-1.0.1-linux-amd64.deb">Linux .deb</a>
+      <p>Debian and Ubuntu · amd64 package</p>
+    </li>
+  </ul>
+  <div class="release-links">
+    <a href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/tag/v1.0.1-hardening">Release notes</a>
+    <a href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/download/v1.0.1-hardening/SHA256SUMS.txt">SHA-256 checksums</a>
+    <a href="#install">Installation help</a>
   </div>
 </section>
 <section class="section wrap rule" id="install"><div class="copy">
-  <h2>Install or run from a folder</h2>
-  <ol>
-    <li>Download your preferred file and <strong>SHA256SUMS.txt</strong> from this page.</li>
-    <li><strong>Verify the checksum.</strong> Windows: open PowerShell in the download folder and run <code>Get-FileHash -Algorithm SHA256 "./ALIVE-Presenter-1.0.1-win-x64.exe"</code>. Linux: run <code>sha256sum -c SHA256SUMS.txt</code> in the download folder. Compare the result with the matching line in the checksum file.</li>
-    <li><strong>Windows:</strong> open the verified installer and follow the prompts. Data goes to your Windows profile.</li>
-    <li><strong>Linux AppImage:</strong> make it executable (<code>chmod +x ALIVE-Presenter-1.0.1-linux-x86_64.AppImage</code>) and run it. No install needed; delete the file to remove it.</li>
-    <li><strong>Linux .deb:</strong> <code>sudo dpkg -i ALIVE-Presenter-1.0.1-linux-amd64.deb</code>, then launch ALIVE Presenter from your apps menu.</li>
-  </ol>
-  <p>For help from within the app, open <strong>Settings → About → Open guide</strong>.</p>
+  <h2>Install or run the app</h2>
+  <p>Download the file for your computer and <strong>SHA256SUMS.txt</strong>. Compare the SHA-256 hash of your download with its line in the checksum file before running it.</p>
+  <dl class="rows install-choices">
+    <div><dt>Windows installer</dt><dd>In PowerShell, run <code>Get-FileHash -Algorithm SHA256 "./ALIVE-Presenter-1.0.1-win-x64.exe"</code>. The installer is unsigned, so SmartScreen may flag it. Follow your church’s security policy if Windows blocks the verified file.</dd></div>
+    <div><dt>Linux AppImage</dt><dd>In the download folder, run <code>sha256sum --ignore-missing -c SHA256SUMS.txt</code>. Make the verified AppImage executable and open it.</dd></div>
+    <div><dt>Linux .deb</dt><dd>Use the same Linux checksum command. Install the verified package with <code>sudo dpkg -i ALIVE-Presenter-1.0.1-linux-amd64.deb</code>, then open the app from your apps menu.</dd></div>
+  </dl>
+  <p>For setup and projection help, open <strong>Settings → About → Open guide</strong> in the app.</p>
 </div></section>
-<section class="section wrap rule" id="honest-board">
-  <div class="section-heading"><h2>The Honest Board</h2><p class="lead">Earlier hands-on experience and the latest release checks.</p></div>
+<section class="section wrap rule" id="honest-board" aria-labelledby="verification-title">
+  <div class="section-heading"><h2 id="verification-title">Release verification</h2><p class="lead">What has been checked, and what still needs a run at a church.</p></div>
   <div class="honest">
-    <article><h3>Tried by a person on a real PC</h3><ul><li>The owner tested earlier builds on a CHUWI laptop and an 8 GB RAM church computer.</li><li>Church testing included a physical sanctuary display and smooth video playback.</li><li>Rapid PowerPoint slide changes produced visual artifacts in earlier hands-on testing.</li></ul></article>
-    <article><h3>Checked by automated tests</h3><ul><li>The v1.0.1 PowerPoint fix passed automated Windows checks through a 70-slide image presentation, including rapid changes and pixel checks on the Live monitor and local projector window.</li><li>Automated checks also covered timer positioning, separate Preview and Live contrast settings, and display reconnect with a simulated external display.</li><li>The v1.0.1-hardening update passed the full automated suite on Linux (402 checks) covering the safety cover, back-to-previous, keyboard lists, and search/save failure recovery; typecheck and lint are clean.</li><li>The Windows packaged build was installed and tested by a person on Windows.</li></ul></article>
-    <article><h3>Not yet tested</h3><ul><li>Physical HDMI/projector verification of the v1.0.1 PowerPoint fix is still pending.</li><li>Mixed-DPI projection, physical cable recovery, and the interactive installer wizard remain unverified for this release.</li></ul></article>
+    <article><h3>Hands-on checks</h3><p>The maintainer tested the packaged hardening build on Windows. Earlier builds were tried on a CHUWI laptop, an 8 GB church computer, and a sanctuary display.</p></article>
+    <article><h3>Automated checks</h3><p>The hardening notes report 1,529 unit checks passed, 1 failed, and 22 skipped. Linux end-to-end checks recorded 402 passed, 1 failed, and 46 skipped. The notes also record clean type and lint checks.</p></article>
+    <article><h3>Physical display checks pending</h3><p>The PowerPoint fix passed automated Windows checks through a 70-slide deck. Physical HDMI projection of that fix, mixed-DPI projection, cable recovery, and the interactive installer wizard are still listed as unverified.</p></article>
   </div>
-  <p><a class="text-link" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/releases/tag/v1.0.1-hardening">Read the v1.0.1-hardening release notes</a></p>
+  <p><a class="text-link" href="https://github.com/jemzar-ai-studios/ALIVE-Presenter-APP/blob/main/docs/release-notes-v1.0.1-hardening.md">Read the full verification notes</a></p>
 </section>
 <section class="section wrap rule" id="bible-editions">
-  <div class="section-heading"><h2>Included Bible editions</h2><p class="lead">The Windows release includes the editions below. Attribution and redistribution terms are in the release notice.</p></div>
+  <div class="section-heading"><h2>Included Bible editions</h2><p class="lead">The app ships with these Bible resources. See the edition notices for attribution and redistribution terms.</p></div>
   <dl class="rows">
     <div><dt>English</dt><dd>King James Version, American Standard Version, World English Bible</dd></div>
     <div><dt>Spanish</dt><dd>Reina-Valera 1909, Versión Biblia Libre</dd></div>

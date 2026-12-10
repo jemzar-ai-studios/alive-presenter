@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-    <title>ALIVE Presenter · For every church</title>
-  <meta name="description" content="Free and open-source church presentation software for small churches: lyrics, Scripture, slides and timers on the projector. Works offline, with a safety cover for mistakes.">
+  <title>ALIVE Presenter · Church presentation software</title>
+  <meta name="description" content="Free, open-source church presentation software for Windows and Linux. Prepare a service and present lyrics, Scripture, slides, media, and timers.">
   <meta name="theme-color" content="#17191E">
-  <meta property="og:title" content="ALIVE Presenter · For every church">
-  <meta property="og:description" content="Free and open-source church presentation software for small churches: lyrics, Scripture, slides and timers on the projector. Works offline, with a safety cover for mistakes.">
+  <meta property="og:title" content="ALIVE Presenter · Church presentation software">
+  <meta property="og:description" content="Free, open-source church presentation software for Windows and Linux. Prepare a service and present lyrics, Scripture, slides, media, and timers.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://jemzar-ai-studios.github.io/alive-presenter/assets/social.png">
   <meta property="og:image:alt" content="ALIVE Presenter — church presentation software for lyrics, Scripture, slides and timers">
@@ -16,7 +16,6 @@
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/launch.css">
   <script src="assets/launch.js" defer></script>
-
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -35,36 +34,55 @@
 <section class="launch-hero" aria-labelledby="hero-title">
   <div class="wrap launch-grid">
     <div class="launch-copy">
-      <p class="eyebrow">An open-source ministry project</p>
-      <h1 id="hero-title">Presentations for the people <em>who run them.</em></h1>
-      <p class="launch-summary">Most Sundays the person at the laptop is a volunteer who has done this a handful of times. ALIVE Presenter is made for them: build the order of service, check each item in Preview, and only then send it to the projector. If something goes wrong out front, one button covers it, and another brings back what was there a moment ago. It all works offline — no account, no subscription, nothing to upload.</p>
+      <h1 id="hero-title">Church presentation software</h1>
+      <p class="launch-summary">Prepare the order of service and present lyrics, Scripture, slides, media, and timers. Free and open source, built with church volunteers in mind.</p>
       <div class="launch-actions">
-        <a class="launch-button" href="download.html"><span class="download-glyph" aria-hidden="true">↓</span> Download for Windows</a>
-        <a class="launch-secondary" href="features.html">Explore ALIVE Presenter <span aria-hidden="true">↗</span></a>
+        <a class="launch-button" href="download.html">Download ALIVE Presenter</a>
+        <a class="launch-secondary" href="#workspace">See it in use</a>
       </div>
+      <p class="launch-platforms">Windows and Linux · 64-bit</p>
     </div>
     <div class="launch-sanctuary">
       <img src="assets/hero-sanctuary.webp" width="1672" height="941" fetchpriority="high" alt="">
     </div>
   </div>
-  <div class="wrap launch-foot">
-    <p>Free · Open-source · No subscriptions</p>
-    <p>Windows 10 or 11, and Linux · 64-bit</p>
-  </div>
 </section>
 
-<section class="launch-conviction" aria-labelledby="conviction">
-  <div class="wrap">
-    <h2 id="conviction">Ministry doesn't have to be expensive.<br>It shouldn't have to be fragile either.</h2>
-    <p class="launch-summary">A small church rarely has a media team. Usually there is one person, a laptop, and twenty minutes before the service. The software should be forgiving when they are nervous, quick when they are rushed, and quiet when everything is going well. That is the whole design brief behind ALIVE Presenter: professional tools, made simple enough for the person actually standing there.</p>
-    <a class="launch-secondary" href="vision.html">Read our ministry vision <span aria-hidden="true">↗</span></a>
+<section class="workspace-section" id="workspace" aria-labelledby="real-app">
+  <div class="wrap workspace-grid">
+    <div class="workspace-copy">
+      <h2 id="real-app">From the booth to the congregation</h2>
+      <p>Check the next item in Preview while the congregation sees what’s Live. Your songs, Scripture, and slides are available offline after setup.</p>
+      <p>If you need a moment, cover the projector with black or your church logo. Use <strong>Back to previous</strong> to bring back what was on screen.</p>
+      <a class="launch-secondary" href="features.html">Explore the operator tools</a>
+    </div>
+    <div class="product-workbench" data-workbench>
+      <div class="workbench-tabs" data-view-tabs aria-label="Workspace views" hidden>
+        <button type="button" data-view="workspace-preview">Operator workspace</button>
+        <button type="button" data-view="workspace-live">Congregation view</button>
+      </div>
+      <figure class="workbench-panel" id="workspace-preview" data-view-panel>
+        <img src="assets/operator-screen.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A Sunday service schedule beside Preview and Live. The next pair of hymn lines is cued in Preview.">
+        <figcaption>
+          <div><strong>Operator workspace</strong><p>The first lines of Holy, Holy, Holy are Live. The next lines are ready in Preview.</p></div>
+          <a href="assets/operator.png" data-screen-file>View full-size operator screenshot</a>
+        </figcaption>
+      </figure>
+      <figure class="workbench-panel" id="workspace-live" data-view-panel>
+        <img src="assets/projection-screen.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="The first two lines of Holy, Holy, Holy appear in warm white on the graphite projector background.">
+        <figcaption>
+          <div><strong>Congregation view</strong><p>The projector shows the lines marked Live in the operator workspace.</p></div>
+          <a href="assets/projection.png" data-screen-file>View full-size projector screenshot</a>
+        </figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
 <section class="launch-story" id="unseen" aria-labelledby="unseen-title">
   <header class="wrap story-opening">
     <h2 id="unseen-title">The Unseen Hands</h2>
-    <p class="launch-summary">Every Sunday service has people behind it who arrive early, stay late, and are rarely thanked by name. This is for them. ALIVE Presenter tries to make their work a little lighter: fewer surprises, fewer panicked clicks, and a way back when something slips.</p>
+    <p class="launch-summary">For the volunteers who make Sunday worship possible, often without being seen.</p>
   </header>
   <div class="wrap story-scroll" data-story-scroll>
     <aside class="story-aside">
@@ -77,61 +95,20 @@
     <div class="story-films">
       <article class="story-chapter" id="before-service" data-chapter>
         <img src="assets/unseen-early.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A desk lamp lights a laptop, compact audio mixer and coffee mug beside the sanctuary windows.">
-        <div class="chapter-text"><p class="eyebrow chapter-time">Before anyone arrives</p><h3>Some arrive early.</h3><p>Preparing every detail before the first person walks through the door. The schedule is built, the songs are in order, the verses are found — and then there is a moment of quiet before the room fills.</p></div>
+        <div class="chapter-text"><h3>Some arrive early.</h3><p>They lay out the songs, find the readings, and check the projector in the quiet before the room fills.</p></div>
       </article>
       <article class="story-chapter" id="during-service" data-chapter>
         <img src="assets/unseen-serving.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A media volunteer sits at the console, looking past the laptop toward the congregation and lit stage.">
-        <div class="chapter-text"><p class="eyebrow chapter-time">While everyone worships</p><h3>Some serve unseen.</h3><p>Faithfully supporting worship, often without recognition. They advance the next verse, cover the screen while the preacher prays, and bring the picture back — usually at the exact moment everyone is watching.</p></div>
+        <div class="chapter-text"><h3>Some serve unseen.</h3><p>They advance a verse, cover the screen during prayer, and bring the words back as the congregation sings.</p></div>
       </article>
       <article class="story-chapter" id="after-service" data-chapter>
         <img src="assets/unseen-after.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Sunlight falls across rows of empty plastic chairs, with drums and a keyboard beside the sanctuary platform.">
-        <div class="chapter-text"><p class="eyebrow chapter-time">When everyone leaves</p><h3>Their service matters.</h3><p>And the tools they use should make that service a little lighter. If the software is calm all morning, the volunteer can actually worship too. That is the point.</p></div>
+        <div class="chapter-text"><h3>Their service matters.</h3><p>When the last person leaves, they close the laptop and get the booth ready for the next team.</p></div>
       </article>
+      <p class="launch-art-note">These illustrations were generated with AI and depict a small church on a Sunday.</p>
     </div>
   </div>
-</section>
-
-<section class="launch-pledge" aria-labelledby="serve-title">
-  <div class="wrap">
-    <h2 id="serve-title">For the ones who serve unseen.</h2>
-    <p>ALIVE Presenter is free to use and free to change, forever. It works without an internet connection, it never asks for an account, and when something goes wrong in front of everyone, it gives you a cover and a way back. The people who run it deserve tools that are on their side.</p>
-  </div>
-</section>
-
-<section class="workspace-section" id="workspace" aria-labelledby="real-app">
-  <div class="wrap workspace-grid">
-    <div class="workspace-copy">
-      <h2 id="real-app">A quiet workspace for live worship.</h2>
-      <p>Build your schedule, prepare the next item in Preview, and send it Live when it’s ready.</p>
-      <a class="launch-secondary" href="features.html">See how it works <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="product-workbench" data-workbench>
-      <div class="workbench-tabs" data-view-tabs aria-label="Workspace views" hidden>
-        <button type="button" data-view="workspace-preview">Preview</button>
-        <button type="button" data-view="workspace-live">Live Output</button>
-      </div>
-      <figure class="workbench-panel" id="workspace-preview" data-view-panel>
-        <div class="workbench-layer">
-          <img src="assets/operator-screen.webp" width="1384" height="861" loading="lazy" decoding="async" alt="ALIVE Presenter operator workspace. The chorus is ready in Preview while the first verse is Live.">
-          <div class="workbench-live-inset" aria-hidden="true">
-            <span>Live Output</span>
-            <img src="assets/projection-screen.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          </div>
-        </div>
-        <figcaption>
-          <div><strong>Preview</strong><p>The chorus is selected in Preview. The verse is still on the Live monitor.</p></div>
-          <a href="assets/operator.png" data-screen-file>View full-size operator screenshot <span aria-hidden="true">↗</span></a>
-        </figcaption>
-      </figure>
-      <figure class="workbench-panel" id="workspace-live" data-view-panel>
-        <img src="assets/projection-screen.webp" width="800" height="450" loading="lazy" decoding="async" alt="The sample song’s first verse on the projector output.">
-        <figcaption>
-          <div><strong>Live Output</strong><p>The projector shows the verse currently Live.</p></div>
-          <a href="assets/projection.png" data-screen-file>View full-size projector screenshot <span aria-hidden="true">↗</span></a>
-        </figcaption>
-      </figure>
-    </div>
-  </div>
+  <div class="wrap story-vision"><a class="launch-secondary" href="vision.html">Read our ministry vision</a></div>
 </section>
 
 <section class="launch-credits wrap" aria-labelledby="thanks-home">
