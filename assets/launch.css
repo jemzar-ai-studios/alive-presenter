@@ -47,13 +47,20 @@
     grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
     gap: clamp(1.5rem, 3.4vw, 4.25rem);
   }
+  .launch-eyebrow {
+    margin-bottom: .65rem;
+    color: var(--gold);
+    font-size: .85rem;
+    font-weight: 650;
+    line-height: 1.4;
+  }
   .launch-copy h1 {
-    max-width: 15ch;
     margin-bottom: 1rem;
     font-size: clamp(2.75rem, 5.35vw, 5.45rem);
     line-height: 1.02;
-    text-wrap: balance;
   }
+  .launch-copy h1 > * { display: block; }
+  .launch-copy h1 em { color: var(--gold); }
   .launch-summary {
     max-width: 43ch;
     color: var(--ivory);
@@ -266,7 +273,7 @@
     .download-options p { margin-top: .3rem; }
     .launch-hero { padding-top: 2.2rem; }
     .launch-grid { gap: 1.15rem; }
-    .launch-copy h1 { font-size: clamp(2.35rem, 9.5vw, 4.5rem); }
+    .launch-copy h1 { font-size: clamp(2.15rem, 9.5vw, 4.5rem); }
     .launch-sanctuary img { aspect-ratio: 16 / 10; object-position: 79% center; }
     .workbench-tabs button { padding-inline: .72rem; }
     .story-nav { position: static; grid-template-columns: repeat(3, minmax(0,1fr)); border: 0; border-bottom: 1px solid var(--line); }
