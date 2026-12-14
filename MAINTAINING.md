@@ -21,6 +21,10 @@ Keep the official mark at `assets/alive-mark.svg`. When replacing `operator.png`
 
 The hero uses `hero-sanctuary.webp` (1672 × 941). The story uses `unseen-early.webp` and `unseen-serving.webp` (both 1536 × 1024), followed by `unseen-after.webp` (1672 × 941). The story frames use responsive crops. Keep the hero eager, the story images lazy-loaded, and the disclosure beneath the sequence. Check the cross and headline together at narrow widths.
 
+## Update the English guides
+
+Keep each lesson’s MP4, WebP poster and English WebVTT captions together in `assets/guides/`. In `guides.html`, keep the download link and player pointed at the same video. Update the duration, size and practice links if they change. Preserve the master PDF address and existing lesson anchors so shared links still work. Check captions, playback, offline downloads and the narrow layout.
+
 ## Preview locally
 
 With Python installed, serve the static files. From the website root, run the command below and open [the local homepage](http://127.0.0.1:8765/).

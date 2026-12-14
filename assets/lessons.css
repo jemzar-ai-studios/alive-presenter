@@ -1,0 +1,46 @@
+.lessons-intro {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  padding-block: clamp(2.5rem, 5vw, 4.75rem) 2rem;
+}
+.lessons-intro h1 { font-size: clamp(2.6rem, 6vw, 5.35rem); margin-block: .6rem 1rem; }
+.lessons-intro .lead { max-width: 48ch; }
+.manual-links { display: grid; justify-items: start; font-size: .92rem; }
+.manual-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.manual-links a:first-child { margin-bottom: .4rem; }
+.lesson-nav, .lesson-heading, .lesson-links { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem 1.35rem; }
+.lesson-nav { padding-bottom: 1.15rem; }
+.lesson-nav a, .lesson-heading a, .lesson-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.lesson-nav a, .lesson-heading a { color: var(--gold); }
+.lesson-nav a:hover, .lesson-heading a:hover { color: var(--ivory); }
+.lessons { padding-block: clamp(2rem, 4vw, 3.5rem); }
+.lesson-heading { justify-content: space-between; }
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 2.1rem clamp(1.3rem, 2.5vw, 2.4rem);
+  margin-top: 1.6rem;
+}
+#beginner .lesson-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.lesson-grid h3 { font-size: clamp(1.08rem, 1.6vw, 1.33rem); line-height: 1.35; margin-bottom: .8rem; }
+.lesson-grid h3 span { font: 600 .83rem var(--sans); color: var(--gold); margin-right: .5rem; }
+.lesson-grid p, .lessons details p { color: var(--silver); margin-top: .8rem; max-width: 60ch; }
+.lesson-links { font-size: .9rem; gap: 0 1rem; }
+.lessons summary { cursor: pointer; color: var(--gold); padding: 1rem 0; }
+@media (max-width: 1050px) {
+  .lesson-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 740px) {
+  .lessons-intro, .lesson-grid, #beginner .lesson-grid { grid-template-columns: minmax(0,1fr); gap: 1.4rem; }
+  .lessons-intro { padding-bottom: .75rem; }
+  .lesson-nav { gap: 0 1rem; font-size: .9rem; }
+  .lesson-heading { align-items: start; flex-direction: column; }
+  .lesson-grid { margin-top: .7rem; }
+}
+@media print {
+  .guide-video, .lesson-nav, .lesson-links { display: none; }
+  .lesson-grid, #beginner .lesson-grid { display: block; }
+  .lesson-grid article { margin-bottom: 1.2rem; break-inside: avoid; }
+}
